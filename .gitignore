@@ -1,0 +1,60 @@
+# LaTeX .gitignore for no-three-in-line-articles
+# NOTE: Source .tex files and compiled .pdf files are intentionally TRACKED in this repository.
+# Only intermediate LaTeX build artifacts and OS/editor clutter are ignored.
+
+# Core LaTeX auxiliary and log files
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.synctex(busy)
+
+# Bibliography (BibTeX / BibLaTeX / Biber)
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+
+# Index, glossary, nomenclature
+*.idx
+*.ilg
+*.ind
+*.glo
+*.gls
+*.glg
+*.ist
+*.acn
+*.acr
+*.alg
+
+# Beamer & presentation intermediates
+*.nav
+*.snm
+*.vrb
+
+# Intermediate output formats (keep .pdf tracked)
+*.xdv
+*.dvi
+*.ps
+
+# Misc LaTeX / TeX temp files
+*.tmp
+*.bak
+*.sav
+*.thm
+*.loa
+*.lol
+*.mw
+*.pdfsync
+*_minted*/
+
+# OS & Python scratch
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
